@@ -1,0 +1,13 @@
+{
+  "name": "png-phys-300dpi-and-base36-codec",
+  "version": "1.0.0",
+  "description": "Zero-dependency browser/Node utilities: 21-byte PNG pHYs 300-DPI chunk injector and lossless 9-char Base-36 5-axis score codec.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["png", "phys", "dpi", "canvas", "base36", "codec", "zero-dependency"],
+  "license": "MIT",
+  "homepage": "https://idoltypes.com/"
+}
